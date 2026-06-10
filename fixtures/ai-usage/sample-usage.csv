@@ -1,0 +1,4 @@
+recordId,timestamp,provider,model,workspaceOrTeam,productOrFeature,inputTokens,outputTokens,cachedTokens,costUsd,latencyMs,requestId,attributionConfidence,clientId
+rec-001,2025-05-01T10:00:00.000Z,openai,gpt-4o,platform-team,cmdb-assistant,15000,3000,0,18.00,1200,req-001,0.95,client-acme
+rec-002,2025-05-01T11:00:00.000Z,anthropic,claude-sonnet-4-20250514,finance-team,report-gen,8000,2000,500,8.25,900,req-002,0.90,client-acme
+rec-003,2025-05-02T09:00:00.000Z,openai,gpt-4o-mini,platform-team,cmdb-assistant,50000,10000,0,4.75,800,req-003,0.95,client-acme

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+infra/cdk.out/
+.env
+.env.*
+!.env.example
+*.db
+*.duckdb
+.DS_Store
+coverage/

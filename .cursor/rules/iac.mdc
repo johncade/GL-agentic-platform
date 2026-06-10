@@ -1,0 +1,49 @@
+---
+description: Infrastructure as Code standards for AWS CDK
+globs: infra/**/*
+alwaysApply: false
+---
+
+# IaC Standards
+
+## Tooling
+
+- **AWS CDK** with TypeScript (consistent with application stack)
+- Synth via `bun run infra:synth`; deploy only after `cdk diff` review
+
+## Construct organization
+
+```
+infra/
+  lib/
+    shared-core/       # Orchestration, API, MCP host
+    client-data-plane/ # Per-client S3, RDS, IAM
+    mcp-host/          # MCP server deployment helpers
+  bin/
+```
+
+## Tagging (mandatory on all resources)
+
+- `ClientId` — empty for shared core; set per client data plane
+- `Environment` — dev | staging | prod
+- `ManagedBy` — GriffinLabs
+
+## Security defaults
+
+- Encryption at rest (S3 SSE, RDS encryption)
+- Least-privilege IAM; read-only client role default
+- No public S3 buckets
+- VPC endpoints where cost-effective
+
+## Change process
+
+- All infra changes via CDK + PR review
+- `cdk diff` output required in PR for deploy changes
+- Destructive changes need explicit approval note in PR description
+- No clickops
+
+## Client data plane
+
+- One nested stack or stack per `ClientId`
+- Isolated S3 bucket, Postgres database/schema, IAM role
+- Reference patterns from bootstrap-cloud-box-cdk where applicable

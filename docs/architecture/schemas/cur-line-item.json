@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://griffinlabs.io/schemas/cur-line-item/v1",
+  "title": "Normalized CUR Line Item",
+  "type": "object",
+  "required": ["lineItemId", "usageStartDate", "usageEndDate", "service", "costUsd", "clientId"],
+  "properties": {
+    "lineItemId": { "type": "string" },
+    "usageStartDate": { "type": "string", "format": "date-time" },
+    "usageEndDate": { "type": "string", "format": "date-time" },
+    "service": { "type": "string" },
+    "productCode": { "type": "string" },
+    "usageType": { "type": "string" },
+    "operation": { "type": "string" },
+    "resourceId": { "type": "string" },
+    "costUsd": { "type": "number" },
+    "usageAmount": { "type": "number" },
+    "usageUnit": { "type": "string" },
+    "accountId": { "type": "string" },
+    "region": { "type": "string" },
+    "tags": { "type": "object", "additionalProperties": { "type": "string" } },
+    "clientId": { "type": "string" }
+  }
+}

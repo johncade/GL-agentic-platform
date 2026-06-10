@@ -1,0 +1,14 @@
+---
+description: Data ingestion and schema patterns
+globs: "{src/ingestion/**,src/schemas/**}"
+alwaysApply: false
+---
+
+# Data Plane Standards
+
+- Zod schemas in `src/schemas/` are source of truth; JSON schemas in `docs/architecture/schemas/` for docs
+- Ingestion modules: `ingest` / `import` + `store` pattern
+- Throw typed errors: `CurIngestionError`, `AiIngestionError`, `FinOpsCalculationError`
+- Fixtures in `fixtures/` for all golden-file tests
+- Per-client isolation: always filter by `clientId`
+- CUR: `CurStore`; AI: `AiUsageStore`; metrics: `CloudWatchStore`

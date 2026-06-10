@@ -1,0 +1,13 @@
+---
+description: MCP server configuration and tool boundaries
+globs: "{mcp/**,src/mcp/**}"
+alwaysApply: false
+---
+
+# MCP Standards
+
+- Config shape: `{ "mcpServers": { "name": { ... } } }` in `mcp/mcp-suite.json`
+- Staged enablement: billing and cloud tools `disabled: true` until credentials verified
+- Secrets via `${ENV_VAR}` placeholders — never commit values
+- Custom MCP servers live in `src/mcp/`
+- All external AWS/API actions go through MCP, not direct SDK calls in agents (except ingestion pipelines)

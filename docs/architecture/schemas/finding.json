@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://griffinlabs.io/schemas/finding/v1",
+  "title": "Agent Finding",
+  "type": "object",
+  "required": [
+    "findingId",
+    "clientId",
+    "agentId",
+    "type",
+    "severity",
+    "title",
+    "description",
+    "createdAt"
+  ],
+  "properties": {
+    "findingId": { "type": "string" },
+    "clientId": { "type": "string" },
+    "agentId": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": [
+        "optimization",
+        "anomaly",
+        "assessment",
+        "governance",
+        "waste",
+        "commitment",
+        "tokenomics"
+      ]
+    },
+    "severity": { "type": "string", "enum": ["info", "low", "medium", "high", "critical"] },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "estimatedMonthlySavingsUsd": { "type": "number" },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "queryId": { "type": "string" },
+        "source": { "type": "string" },
+        "rawValue": { "type": "number" }
+      },
+      "required": ["queryId", "source"]
+    },
+    "autonomyTier": { "type": "string", "enum": ["advisory", "prescriptive", "automated"] },
+    "createdAt": { "type": "string", "format": "date-time" }
+  }
+}

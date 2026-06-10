@@ -1,0 +1,14 @@
+---
+description: FinOps domain calculation and provenance rules
+alwaysApply: true
+---
+
+# FinOps Domain Rules
+
+- Never return zero or empty on invalid financial input — throw typed errors
+- Every dollar figure in findings or reports needs `evidence.queryId` and `evidence.source`
+- Cloud and AI FinOps analyzed with equal rigor in combined pipelines
+- Autonomy tiers: Advisory (default), Prescriptive (IaC read), Automated (scoped write)
+- GPU ESR via `src/finops/gpu-esr.ts` for AI workload economics on AWS
+- Meta-FinOps: track platform agent run costs per client (Phase 2)
+- Use glossary terms from `docs/requirements/glossary.md`

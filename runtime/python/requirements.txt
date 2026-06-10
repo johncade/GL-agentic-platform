@@ -1,0 +1,3 @@
+# Pin versions when AgentCore/Strands SDK is wired for pilot deploy
+# strands-agents
+# bedrock-agentcore

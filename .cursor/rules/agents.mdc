@@ -1,0 +1,15 @@
+---
+description: Specialist agent implementation patterns
+globs: src/agents/**/*
+alwaysApply: false
+---
+
+# Agent Implementation Standards
+
+- Each agent in `src/agents/<name>.ts` exports a pure `run*` function
+- Agents write `Finding` objects with required `evidence.queryId` for financial data
+- Default `autonomyTier` is `advisory` unless story specifies otherwise
+- Agent IDs match `docs/architecture/agents.md` catalog
+- Client-facing text generation delegates to `executive-narrative` agent
+- Pair agent code with tests in `*.test.ts` and eval cases in `src/eval/`
+- Skills in `skills/` provide playbook context for AgentCore deployment

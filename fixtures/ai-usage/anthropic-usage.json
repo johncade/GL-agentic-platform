@@ -1,0 +1,11 @@
+{
+  "data": [
+    {
+      "model": "claude-sonnet-4-20250514",
+      "input_tokens": 8000,
+      "output_tokens": 2000,
+      "cache_read_input_tokens": 500,
+      "cost_usd": 8.25
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+---
+description: Spec-driven development and delivery standards
+alwaysApply: true
+---
+
+# SDLC Standards
+
+## Spec-driven development (mandatory)
+
+1. User story + AC in `docs/requirements/stories/`
+2. Feature spec in `docs/specs/SPEC-XXX.md` using `docs/sdlc/spec-template.md`
+3. Failing tests that map 1:1 to acceptance criteria
+4. Implementation until tests pass
+5. PR with AC checklist
+
+## Pull requests
+
+- Reference feature spec path in description
+- Conventional commits: `feat:`, `fix:`, `docs:`, `test:`, `infra:`
+- No feature implementation without approved spec (hotfixes excepted)
+- Agent features require eval tests in `src/eval/`, not only unit tests
+- Client-facing narratives require human-in-the-loop review note in Phase 1
+
+## Quality gates before merge
+
+- `bun test` — all green
+- `bun run lint` — clean
+- `bun run infra:synth` — when `infra/` changed
+
+## Documentation
+
+- Update `docs/sdlc/backlog.md` status when epics complete
+- New risks go in `docs/sdlc/risks.md`

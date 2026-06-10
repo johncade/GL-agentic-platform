@@ -1,0 +1,56 @@
+[
+  {
+    "lineItemId": "li-001",
+    "usageStartDate": "2025-05-01T00:00:00.000Z",
+    "usageEndDate": "2025-05-01T23:59:59.000Z",
+    "service": "Amazon Elastic Compute Cloud",
+    "productCode": "AmazonEC2",
+    "usageType": "BoxUsage:t3.large",
+    "resourceId": "i-0abc123",
+    "costUsd": 120.5,
+    "usageAmount": 720,
+    "usageUnit": "Hrs",
+    "accountId": "111111111111",
+    "region": "us-east-1",
+    "tags": { "Team": "platform" },
+    "clientId": "client-acme"
+  },
+  {
+    "lineItemId": "li-002",
+    "usageStartDate": "2025-05-01T00:00:00.000Z",
+    "usageEndDate": "2025-05-01T23:59:59.000Z",
+    "service": "Amazon Simple Storage Service",
+    "productCode": "AmazonS3",
+    "costUsd": 45.25,
+    "accountId": "111111111111",
+    "region": "us-east-1",
+    "clientId": "client-acme"
+  },
+  {
+    "lineItemId": "li-003",
+    "usageStartDate": "2025-05-01T00:00:00.000Z",
+    "usageEndDate": "2025-05-01T23:59:59.000Z",
+    "service": "Amazon Elastic Compute Cloud",
+    "productCode": "AmazonEC2",
+    "usageType": "EBS:VolumeUsage",
+    "resourceId": "vol-unattached-001",
+    "costUsd": 32.0,
+    "usageAmount": 500,
+    "usageUnit": "GB-Mo",
+    "accountId": "111111111111",
+    "region": "us-east-1",
+    "clientId": "client-acme"
+  },
+  {
+    "lineItemId": "li-004",
+    "usageStartDate": "2025-05-02T00:00:00.000Z",
+    "usageEndDate": "2025-05-02T23:59:59.000Z",
+    "service": "Amazon Bedrock",
+    "productCode": "AmazonBedrock",
+    "usageType": "ClaudeUsage",
+    "costUsd": 18.75,
+    "accountId": "111111111111",
+    "region": "us-east-1",
+    "clientId": "client-acme"
+  }
+]

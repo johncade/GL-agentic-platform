@@ -1,0 +1,11 @@
+{
+  "clientId": "client-acme",
+  "metric": "DailySpendUsd",
+  "points": [
+    { "date": "2025-05-01", "value": 210.0 },
+    { "date": "2025-05-02", "value": 215.5 },
+    { "date": "2025-05-03", "value": 218.0 },
+    { "date": "2025-05-04", "value": 450.0 },
+    { "date": "2025-05-05", "value": 220.0 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "data": [
+    {
+      "aggregation_window": "1d",
+      "n_requests": 150,
+      "operation": "completion",
+      "snapshot_id": "snap-001",
+      "n_context_tokens_total": 65000,
+      "n_generated_tokens_total": 13000,
+      "cost_usd": 17.25,
+      "model": "gpt-4o"
+    }
+  ]
+}

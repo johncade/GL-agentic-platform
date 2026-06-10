@@ -1,0 +1,42 @@
+---
+description: Technology and infrastructure stack for GriffinLabs Agentic FinOps Platform
+alwaysApply: true
+---
+
+# Technology Stack
+
+## Languages and runtime
+
+- **Primary:** TypeScript (`strict: true`)
+- **Package manager / runtime:** Bun (`bun install`, `bun run`, `bun test`, `bunx`)
+- **Python:** Only in `runtime/python/` for Strands/AgentCore SDK glue when required
+
+## Agent platform
+
+- **Runtime:** AWS Bedrock AgentCore + Strands Agents on AWS
+- **Orchestration:** Strands multi-agent; LangGraph only for deterministic pipelines in `src/pipelines/`
+- **Tools:** MCP for all external boundaries — see `mcp/mcp-suite.json`
+
+## Data plane
+
+- **Postgres:** findings, AI usage, metadata, eval scores
+- **DuckDB:** CUR analytics (dev/small clients); Athena for large prod per ADR-002
+- **S3:** CUR Parquet, report artifacts
+
+## API and observability
+
+- **Internal API:** REST in `src/api/` (tRPC optional later)
+- **Validation:** Zod at ingestion and API boundaries
+- **Telemetry:** OpenTelemetry; `ai_usage` events for meta-FinOps
+
+## Auth
+
+- IAM roles per client data plane
+- No long-lived credentials in repository
+- Secrets via env / AWS Secrets Manager
+
+## Layout
+
+- `src/<domain>/` mirrors architecture containers (ingestion, agents, orchestration, schemas)
+- `infra/` for AWS CDK
+- `docs/specs/` for feature specs; `docs/requirements/` for stories

@@ -1,0 +1,14 @@
+---
+description: Requirements and product constraints for GriffinLabs Agentic FinOps Platform
+alwaysApply: true
+---
+
+# Requirements Standards
+
+- Every feature starts from a user story in `docs/requirements/stories/` with explicit acceptance criteria (AC-*.n).
+- Dual-pillar parity: Cloud FinOps and AI FinOps requirements have equal priority; do not defer AI FinOps as "future nice-to-have".
+- Tag every remediation-related story with an autonomy tier: Advisory, Prescriptive, or Automated.
+- Dollar amounts and metrics in agent output must trace to a data source via `queryId` or provenance reference — never invented.
+- Mid-market ICP: light procurement, founder-led review gates on client-facing narratives (Phase 1).
+- Use glossary terms from `docs/requirements/glossary.md` consistently in specs, code comments, and findings.
+- Reference the PRD and capability matrix when scoping new work.

@@ -1,0 +1,49 @@
+---
+description: TypeScript and Bun coding standards
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# TypeScript + Bun Standards
+
+## Runtime
+
+- Use **Bun** — not Node, npm, or pnpm for this project
+- Scripts via `bun run`; CLI tools via `bunx`
+- Lockfile: `bun.lock`
+
+## Testing
+
+- `bun test` native runner
+- Test files: `*.test.ts` adjacent to source or in `__tests__/`
+- Use fixtures from `fixtures/` for financial golden tests
+
+## Linting
+
+- **Biome** for format + lint (`bun run lint`)
+- Run `bun run lint:fix` before commit
+
+## TypeScript
+
+- `strict: true` in tsconfig
+- No `any` without ADR exception
+- **Zod** for validation at API, MCP, and ingestion boundaries
+- Absolute imports via `@/` path alias
+
+## FinOps code rules
+
+- Financial calculations throw typed errors (`CurIngestionError`, `FinOpsCalculationError`) — never return 0 on bad input
+- Dollar amounts include provenance metadata (`queryId`, `source`)
+- Use `src/schemas/` Zod types as single source of truth
+
+## File layout
+
+```
+src/
+  agents/        # Specialist agent logic
+  orchestration/ # Router, planner, memory, eval
+  ingestion/     # CUR, CloudWatch, AI providers
+  schemas/       # Zod schemas
+  assessment/    # Templates, rubric
+  api/           # REST handlers
+```
