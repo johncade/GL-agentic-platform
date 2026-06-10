@@ -19,12 +19,19 @@ bun run typecheck
 bun run infra:synth
 ```
 
+Generate a Cloud FinOps pilot packet from fixture data:
+
+```bash
+bun run report:cloud -- --client client-acme
+```
+
 ## Documentation
 
 - Requirements: `docs/requirements/`
 - Architecture: `docs/architecture/`
 - SDLC: `docs/sdlc/`
 - Feature specs: `docs/specs/`
+- Delivery workflows: `docs/delivery/`
 
 ## SDLC
 
