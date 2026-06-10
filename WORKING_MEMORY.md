@@ -24,3 +24,10 @@
 ## Agent IDs
 
 - `cloud-cost-analyst`, `tokenomics-analyst`, `executive-narrative`, `anomaly-agent`, `assessment-agent`
+
+## Milestone status
+
+- **Phase 0 Methodology / Assessment:** complete as of June 10, 2026.
+- Closeout: `docs/sdlc/phase-retros/phase-0-methodology.md`
+- Consultant packet: `docs/delivery/phase-0-assessment-packet.md`
+- Next milestone: Phase 1 Cloud FinOps Core, entered when a fixture or client CUR export can produce a monthly Markdown narrative with provenance-backed findings.
